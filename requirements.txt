@@ -1,0 +1,9 @@
+# To-Do List Manager - Requirements
+
+# No external packages required
+# All dependencies are part of Python standard library:
+# - tkinter (GUI)
+# - sqlite3 (Database)
+# - datetime (Date handling)
+
+# Python 3.6+ required
