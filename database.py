@@ -21,11 +21,11 @@ class Database:
         self.create_table()
     
     def get_connection(self):
-        """Create and return a database connection"""
+        """Create and return a database connections """
         return sqlite3.connect(self.db_name)
     
     def create_table(self):
-        """Create tasks table if it doesn't exist"""
+        """Create tasks table if it does not exist"""
         try:
             conn = self.get_connection()
             cursor = conn.cursor()
